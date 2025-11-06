@@ -1,6 +1,5 @@
-# VBF Transformer Project
-
-This project implements a Transformer-based model for VBF Di-Tau analysis.
+# Manchester HEP AI
+A global repository for University of Manchester machine learning tools for use in high-energy physics analyses.
 
 ## Installation
 
@@ -18,7 +17,7 @@ Then, activate the environment:
 conda activate vbf_ditau
 ```
 
-### 2. Install the VBFTransformer Package
+### 2. Install the package
 
 Install the project as a Python package in editable mode. This allows you to make changes to the source code and have them immediately reflected without reinstalling.
 
